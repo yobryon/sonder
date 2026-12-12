@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-03",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20261203,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2026-12-03.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2026-12-03.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2026-12-03-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2026-12-03-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.839001,
+    "rms": 0.119809456,
+    "notes": 2636,
+    "events": 382
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 9.65,
+      "text": "car in lane 0",
+      "importance": 0.5284275818468509
+    },
+    {
+      "at": 57.9,
+      "text": "section: build — build 1/22 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 142.62,
+      "text": "section: peak — peak 1/15 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 201.94,
+      "text": "section: release — release 1/22 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 283.46,
+      "text": "section: intro — intro 1/20 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 358.82,
+      "text": "section: build — build 1/30 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 479.78000000000003,
+      "text": "section: peak — peak 1/20 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 558.1800000000001,
+      "text": "section: release — release 1/30 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 578.62,
+      "text": "now in D ionian",
+      "importance": 0.5
+    }
+  ]
+}

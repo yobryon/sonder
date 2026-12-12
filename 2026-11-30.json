@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-30",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20261130,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2026-11-30.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2026-11-30.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2026-11-30-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2026-11-30-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.7523288,
+    "rms": 0.12122078,
+    "notes": 2230,
+    "events": 347
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 6.83,
+      "text": "car in lane 3",
+      "importance": 0.4811448890207658
+    },
+    {
+      "at": 80.06,
+      "text": "section: build — build 1/36 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 219.14000000000001,
+      "text": "section: peak — peak 1/24 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 318.02,
+      "text": "section: release — release 1/36 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 381.58,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 443.78000000000003,
+      "text": "now in D lydian",
+      "importance": 0.5
+    },
+    {
+      "at": 456.46000000000004,
+      "text": "section: intro — intro 1/14 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 513.26,
+      "text": "section: build — build 1/21 · arc 0.20 · answering car",
+      "importance": 0.6
+    }
+  ]
+}
