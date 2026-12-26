@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-13",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20261213,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2026-12-13.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2026-12-13.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2026-12-13-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2026-12-13-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.7081047,
+    "rms": 0.12146915,
+    "notes": 2233,
+    "events": 375
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 5.15,
+      "text": "car in lane 0",
+      "importance": 0.46826343209102295
+    },
+    {
+      "at": 68.86,
+      "text": "section: build — build 1/32 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 186.66,
+      "text": "section: peak — peak 1/21 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 272.1,
+      "text": "section: release — release 1/32 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 395.98,
+      "text": "section: intro — intro 1/22 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 483.02,
+      "text": "section: build — build 1/34 · arc 0.20 · answering car",
+      "importance": 0.6
+    }
+  ]
+}
