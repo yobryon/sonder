@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-20",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20261220,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2026-12-20.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2026-12-20.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2026-12-20-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2026-12-20-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.78318703,
+    "rms": 0.12173011,
+    "notes": 2291,
+    "events": 393
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 4.7299999999999995,
+      "text": "car in lane 2",
+      "importance": 0.47154499157597285
+    },
+    {
+      "at": 50.22,
+      "text": "section: build — build 1/21 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 129.74,
+      "text": "section: peak — peak 1/14 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 184.22,
+      "text": "section: release — release 1/21 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 310.22,
+      "text": "section: intro — intro 1/16 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 373.34000000000003,
+      "text": "section: build — build 1/23 · arc 0.21 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 414.66,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 464.02,
+      "text": "section: peak — peak 1/16 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 478.66,
+      "text": "now in D lydian",
+      "importance": 0.5
+    },
+    {
+      "at": 529.66,
+      "text": "section: release — release 1/23 · arc 0.71 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 577.22,
+      "text": "now in D ionian",
+      "importance": 0.5
+    }
+  ]
+}

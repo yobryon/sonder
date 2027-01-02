@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20261206,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2026-12-06.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2026-12-06.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2026-12-06-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2026-12-06-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.68779254,
+    "rms": 0.120352365,
+    "notes": 2365,
+    "events": 309
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 7.25,
+      "text": "car in lane 2",
+      "importance": 0.5217847506519826
+    },
+    {
+      "at": 61.78,
+      "text": "section: build — build 1/23 · arc 0.21 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 150.98,
+      "text": "section: peak — peak 1/16 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 215.18,
+      "text": "section: release — release 1/23 · arc 0.71 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 304.3,
+      "text": "section: intro — intro 1/18 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 371.1,
+      "text": "section: build — build 1/27 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 475.14,
+      "text": "section: peak — peak 1/18 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 546.1,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 548.1800000000001,
+      "text": "section: release — release 1/27 · arc 0.70 · answering car",
+      "importance": 0.6
+    }
+  ]
+}

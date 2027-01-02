@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-23",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20261223,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2026-12-23.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2026-12-23.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2026-12-23-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2026-12-23-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.7170689,
+    "rms": 0.121168725,
+    "notes": 2816,
+    "events": 356
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 4.49,
+      "text": "car in lane 0",
+      "importance": 0.5346213372633406
+    },
+    {
+      "at": 58.1,
+      "text": "section: build — build 1/23 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 146.78,
+      "text": "section: peak — peak 1/15 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 202.86,
+      "text": "section: release — release 1/23 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 284.1,
+      "text": "section: intro — intro 1/26 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 379.78000000000003,
+      "text": "section: build — build 1/38 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 412.7,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 482.02,
+      "text": "now in D lydian",
+      "importance": 0.5
+    },
+    {
+      "at": 528.26,
+      "text": "section: peak — peak 1/26 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 549.54,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 597.98,
+      "text": "now in D lydian",
+      "importance": 0.5
+    }
+  ]
+}

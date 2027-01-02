@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-22",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20261222,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2026-12-22.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2026-12-22.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2026-12-22-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2026-12-22-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.8407985,
+    "rms": 0.121714875,
+    "notes": 2518,
+    "events": 342
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 10.250000000000002,
+      "text": "car in lane 1",
+      "importance": 0.5456145113181936
+    },
+    {
+      "at": 65.78,
+      "text": "section: build — build 1/27 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 135.06,
+      "text": "section: peak — peak 1/18 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 197.34,
+      "text": "section: release — release 1/27 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 354.7,
+      "text": "section: intro — intro 1/19 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 430.66,
+      "text": "section: build — build 1/29 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 453.74,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 517.22,
+      "text": "now in D lydian",
+      "importance": 0.5
+    },
+    {
+      "at": 536.78,
+      "text": "section: peak — peak 1/19 · arc 0.50 · answering car",
+      "importance": 0.6
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-01",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20270101,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2027-01-01.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2027-01-01.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2027-01-01-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2027-01-01-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.800413,
+    "rms": 0.12230757,
+    "notes": 2385,
+    "events": 357
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 13.010000000000002,
+      "text": "car in lane 0",
+      "importance": 0.5526452268684189
+    },
+    {
+      "at": 73.58,
+      "text": "section: build — build 1/28 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 142.46,
+      "text": "section: peak — peak 1/19 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 210.70000000000002,
+      "text": "section: release — release 1/28 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 394.62,
+      "text": "section: intro — intro 1/21 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 471.42,
+      "text": "section: build — build 1/32 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 535.78,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 571.46,
+      "text": "now in D lydian",
+      "importance": 0.5
+    },
+    {
+      "at": 595.42,
+      "text": "section: peak — peak 1/21 · arc 0.50 · answering car",
+      "importance": 0.6
+    }
+  ]
+}

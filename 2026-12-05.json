@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20261205,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2026-12-05.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2026-12-05.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2026-12-05-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2026-12-05-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.7707807,
+    "rms": 0.12080905,
+    "notes": 2375,
+    "events": 341
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 4.01,
+      "text": "car in lane 0",
+      "importance": 0.48089133985690846
+    },
+    {
+      "at": 77.62,
+      "text": "section: build — build 1/30 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 195.38,
+      "text": "section: peak — peak 1/20 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 269.1,
+      "text": "section: release — release 1/30 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 434.06,
+      "text": "section: intro — intro 1/16 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 435.7,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 482.22,
+      "text": "now in D lydian",
+      "importance": 0.5
+    },
+    {
+      "at": 498.58,
+      "text": "section: build — build 1/25 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 538.0600000000001,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 579.42,
+      "text": "now in D lydian",
+      "importance": 0.5
+    },
+    {
+      "at": 589.7,
+      "text": "section: peak — peak 1/16 · arc 0.50 · answering car",
+      "importance": 0.6
+    }
+  ]
+}

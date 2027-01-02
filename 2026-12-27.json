@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-27",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20261227,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2026-12-27.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2026-12-27.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2026-12-27-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2026-12-27-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.76477295,
+    "rms": 0.121741205,
+    "notes": 2453,
+    "events": 333
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 16.67,
+      "text": "car in lane 1",
+      "importance": 0.5739109212360214
+    },
+    {
+      "at": 65.34,
+      "text": "section: build — build 1/29 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 144.94,
+      "text": "section: peak — peak 1/19 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 212.14000000000001,
+      "text": "section: release — release 1/29 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 357.26,
+      "text": "section: intro — intro 1/15 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 398.14,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 417.7,
+      "text": "section: build — build 1/22 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 455.82,
+      "text": "now in D lydian",
+      "importance": 0.5
+    },
+    {
+      "at": 502.82,
+      "text": "section: peak — peak 1/15 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 561.94,
+      "text": "section: release — release 1/22 · arc 0.70 · answering car",
+      "importance": 0.6
+    }
+  ]
+}

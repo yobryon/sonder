@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-04",
+  "scene": "night-freeway",
+  "scene_name": "Night Freeway",
+  "description": "Headlights over an overpass at 3am. Simulated traffic, or point it at a camera.",
+  "seed": 20261204,
+  "minutes": 10.0,
+  "files": [
+    {
+      "file": "2026-12-04.mp3",
+      "label": "Night Freeway (offline render)"
+    },
+    {
+      "file": "2026-12-04.sonder.gz",
+      "label": "data log (replay it: drop onto the web UI, or `sonder replay`)"
+    },
+    {
+      "file": "2026-12-04-live.mp3",
+      "label": "live"
+    },
+    {
+      "file": "2026-12-04-live.sonder.gz",
+      "label": "live data log (replay it: drop onto the web UI, or `sonder replay`)"
+    }
+  ],
+  "stats": {
+    "peak": 0.75641453,
+    "rms": 0.121112555,
+    "notes": 2385,
+    "events": 414
+  },
+  "captions": [
+    {
+      "at": 0.0,
+      "text": "traffic is live",
+      "importance": 0.4
+    },
+    {
+      "at": 5.51,
+      "text": "car in lane 3",
+      "importance": 0.5051140094573141
+    },
+    {
+      "at": 61.38,
+      "text": "section: build — build 1/27 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 149.5,
+      "text": "section: peak — peak 1/18 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 220.3,
+      "text": "section: release — release 1/27 · arc 0.70 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 356.1,
+      "text": "section: intro — intro 1/17 · arc 0.00 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 419.98,
+      "text": "section: build — build 1/26 · arc 0.20 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 523.5,
+      "text": "section: peak — peak 1/17 · arc 0.50 · answering car",
+      "importance": 0.6
+    },
+    {
+      "at": 581.78,
+      "text": "now in D ionian",
+      "importance": 0.5
+    },
+    {
+      "at": 593.3000000000001,
+      "text": "section: release — release 1/26 · arc 0.70 · answering car",
+      "importance": 0.6
+    }
+  ]
+}
